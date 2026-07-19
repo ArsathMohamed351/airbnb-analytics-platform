@@ -1,0 +1,11 @@
+aws_dbt_project:
+  outputs:
+    dev:
+      catalog: aws_dw
+      host: d************************
+      http_path: /sql/********************
+      schema: dbt_schema
+      threads: 1
+      token: dapi***********************
+      type: databricks
+  target: dev
