@@ -41,6 +41,17 @@ The project follows industry best practices including incremental loading, Slowl
 
 ---
 
+## dbt Lineage
+
+<img width="1425" height="763" alt="Screenshot 2026-07-19 180514" src="https://github.com/user-attachments/assets/3af95d8d-71d6-472c-a2ea-37cf449a45a4" />
+
+---
+## Model Documentation
+
+
+<img width="1476" height="861" alt="Screenshot 2026-07-19 181151" src="https://github.com/user-attachments/assets/950304f1-f882-454d-bd59-5c818d531370" />
+
+
 # Tech Stack
 
 | Category | Technologies |
